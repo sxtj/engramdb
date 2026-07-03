@@ -1,0 +1,4 @@
+/target
+/lib/
+.claude/settings.local.json
+.DS_Store
